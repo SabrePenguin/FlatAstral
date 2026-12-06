@@ -1,0 +1,12 @@
+{
+  "package": "com.sabrepenguin.flatastral.mixins",
+  "refmap": "mixins.flatastral.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MixinStructureAncientShrine"
+  ],
+  "client": [],
+  "server": []
+}
